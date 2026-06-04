@@ -1,0 +1,6 @@
+{
+  "name": "ERP Mobile",
+  "description": "Simulateur d'application mobile React Native pour un système ERP d'entreprise (Dashboard, Ventes, Stocks, Finance, Clients, RH) avec assistant IA intégré.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
